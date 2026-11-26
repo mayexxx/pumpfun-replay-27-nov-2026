@@ -1,10 +1,10 @@
 import { runBot, LAMPORTS_PER_SOL } from './vendor/makefun-bot.ts';
 
-const BUY_LAMPORTS = 50000000n;
-const STOP_LOSS_BPS = 1200;
+const BUY_LAMPORTS = 20000000n;
+const STOP_LOSS_BPS = 3000;
 
-const TAKE_PROFIT_BPS = 4000;
-const ENTRY_MOMENTUM_BPS = 500;
+const TAKE_PROFIT_BPS = 5000;
+const ENTRY_MOMENTUM_BPS = 65000;
 const MIN_TRADES_FOR_ENTRY = 3;
 const MIN_BUY_LAMPORTS = LAMPORTS_PER_SOL / 100n;
 const MAX_POSITIONS = 5;
